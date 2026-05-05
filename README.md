@@ -85,7 +85,13 @@ Cinexa is a dark-themed, Netflix-inspired desktop IPTV player for Windows. Conne
 
 ## Screenshots
 
-> Screenshots coming soon. Run the app locally to see the full UI.
+| Live TV | Movies |
+|---|---|
+| ![Live TV](assets/screenshots/live-tv.png) | ![Movies](assets/screenshots/movies.png) |
+
+<p align="center">
+  <img src="assets/screenshots/setup.png" width="420" alt="Setup screen" />
+</p>
 
 ---
 
