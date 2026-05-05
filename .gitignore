@@ -1,0 +1,17 @@
+node_modules/
+out/
+dist/
+release/
+*.log
+.DS_Store
+Thumbs.db
+
+# Large bundled binaries — not needed for source repo
+resources/mpv/
+
+# electron-vite cache
+.vite/
+
+# env files
+.env
+.env.*
