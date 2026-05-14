@@ -18,9 +18,8 @@ function createWindow(): BrowserWindow {
       sandbox: false,
       nodeIntegration: false,
       contextIsolation: true,
-      // webSecurity: false is required to load cross-origin stream URLs and logo images
-      // from IPTV providers without CORS restrictions
-      webSecurity: false
+      // Keep webSecurity enabled to enforce same-origin protections.
+      webSecurity: true
     }
   })
 
